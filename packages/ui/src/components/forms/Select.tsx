@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { cn } from '../../utils';
-import { ChevronDown } from 'lucide-react';
+import { ChevronDown } from '@repo/icons';
 
 export type SelectProps = React.SelectHTMLAttributes<HTMLSelectElement>;
 

@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '../utils';
-import { X } from 'lucide-react';
+import { X } from '@repo/icons';
 import { useOnClickOutside, useEscapeKey } from '../hooks';
 
 const dialogVariants = cva('', {

@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '../utils';
-import { Info, CheckCircle, AlertCircle, XCircle, X } from 'lucide-react';
+import { Info, CheckCircle, AlertCircle, XCircle, X } from '@repo/icons';
 
 const alertVariants = cva(
 	'flex items-start gap-3 rounded-lg border p-4',

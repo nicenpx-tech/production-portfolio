@@ -18,6 +18,7 @@
       "version": "0.1.0",
       "dependencies": {
         "@hookform/resolvers": "^5.9.1",
+        "@repo/icons": "workspace:*",
         "@repo/ui": "workspace:*",
         "next": "16.2.10",
         "react": "19.2.8",
@@ -48,6 +49,21 @@
         "@repo/tsconfig": "workspace:*",
       },
     },
+    "packages/icons": {
+      "name": "@repo/icons",
+      "version": "0.0.1",
+      "dependencies": {
+        "lucide-react": "^1.28.0",
+      },
+      "devDependencies": {
+        "@repo/tsconfig": "workspace:*",
+        "@types/react": "^19.0.0",
+        "typescript": "^5",
+      },
+      "peerDependencies": {
+        "react": "^19.2.8",
+      },
+    },
     "packages/tsconfig": {
       "name": "@repo/tsconfig",
       "version": "0.0.1",
@@ -57,9 +73,9 @@
       "version": "0.0.1",
       "dependencies": {
         "@repo/design-tokens": "workspace:*",
+        "@repo/icons": "workspace:*",
         "class-variance-authority": "^0.7.1",
         "clsx": "^2.1.1",
-        "lucide-react": "^1.28.0",
         "react-hook-form": "^7.87.0",
         "tailwind-merge": "^3.6.0",
       },
@@ -309,6 +325,8 @@
     "@portfolio/web": ["@portfolio/web@workspace:apps/web"],
 
     "@repo/design-tokens": ["@repo/design-tokens@workspace:packages/design-tokens"],
+
+    "@repo/icons": ["@repo/icons@workspace:packages/icons"],
 
     "@repo/tsconfig": ["@repo/tsconfig@workspace:packages/tsconfig"],
 

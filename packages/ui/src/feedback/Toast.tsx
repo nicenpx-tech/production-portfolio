@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '../utils';
-import { Check, X, Info, AlertCircle, Loader2, X as CloseIcon } from 'lucide-react';
+import { Check, X, Info, AlertCircle, Loader2, X as CloseIcon } from '@repo/icons';
 
 const toastVariants = cva(
 	'flex items-center gap-3 rounded-lg p-4 shadow-lg',

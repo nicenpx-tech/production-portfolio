@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { cn } from '../utils';
-import { Inbox } from 'lucide-react';
+import { Inbox } from '@repo/icons';
 
 export interface EmptyStateProps extends React.HTMLAttributes<HTMLDivElement> {
 	icon?: React.ReactNode;

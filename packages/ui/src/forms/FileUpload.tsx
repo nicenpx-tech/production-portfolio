@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { cn } from '../utils';
-import { UploadCloud } from 'lucide-react';
+import { UploadCloud } from '@repo/icons';
 
 export interface FileUploadProps
 	extends Omit<React.InputHTMLAttributes<HTMLInputElement>, 'onChange'> {

@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '../utils';
-import { Check } from 'lucide-react';
+import { Check } from '@repo/icons';
 
 const checkboxVariants = cva(
 	'peer h-4 w-4 shrink-0 rounded-sm border border-gray-300 ring-offset-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 dark:border-gray-700 dark:ring-offset-gray-950 dark:focus-visible:ring-indigo-400',

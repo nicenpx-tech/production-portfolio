@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { TextField, type TextFieldProps } from './TextField';
-import { Calendar } from 'lucide-react';
+import { Calendar } from '@repo/icons';
 
 export interface DatePickerProps extends Omit<TextFieldProps, 'value' | 'onChange' | 'type'> {
 	value?: Date;
