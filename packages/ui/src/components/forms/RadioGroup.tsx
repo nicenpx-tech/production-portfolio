@@ -66,7 +66,7 @@ export interface RadioGroupItemProps
  * focus, disabled, and aria-invalid states are reflected.
  */
 export const RadioGroupItem = React.forwardRef<HTMLInputElement, RadioGroupItemProps>(
-	({ className, value, ...props }, ref) => {
+	({ className, value, onBlur, ...props }, ref) => {
 		const group = React.useContext(RadioGroupContext);
 		const disabled = props.disabled ?? group.disabled;
 
@@ -82,7 +82,10 @@ export const RadioGroupItem = React.forwardRef<HTMLInputElement, RadioGroupItemP
 					value={value}
 					checked={group.value === value}
 					onChange={() => group.onValueChange?.(value)}
-					onBlur={group.onBlur}
+					onBlur={(event) => {
+						group.onBlur?.(event);
+						onBlur?.(event);
+					}}
 					disabled={disabled}
 					{...props}
 				/>
@@ -91,7 +94,7 @@ export const RadioGroupItem = React.forwardRef<HTMLInputElement, RadioGroupItemP
 					className={cn(
 						'absolute inset-0 rounded-full border border-gray-300 bg-white transition-colors',
 						'peer-checked:border-indigo-600',
-						'peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-indigo-500 peer-focus-visible:ring-offset-2',
+						'peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-indigo-500 peer-focus-visible:ring-offset-2 dark:peer-focus-visible:ring-offset-gray-900',
 						'peer-disabled:cursor-not-allowed peer-disabled:opacity-50',
 						'peer-aria-invalid:border-red-500',
 						'dark:border-gray-700 dark:bg-gray-900 dark:peer-checked:border-indigo-500'

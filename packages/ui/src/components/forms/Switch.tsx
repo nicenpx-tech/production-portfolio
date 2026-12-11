@@ -37,7 +37,7 @@ export const Switch = React.forwardRef<HTMLInputElement, SwitchProps>(
 					className={cn(
 						'absolute inset-0 rounded-full border-2 border-transparent bg-gray-200 transition-colors',
 						'peer-checked:bg-indigo-600',
-						'peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-indigo-500 peer-focus-visible:ring-offset-2',
+						'peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-indigo-500 peer-focus-visible:ring-offset-2 dark:peer-focus-visible:ring-offset-gray-900',
 						'peer-disabled:cursor-not-allowed peer-disabled:opacity-50',
 						'peer-aria-invalid:border-red-500',
 						'dark:bg-gray-700 dark:peer-checked:bg-indigo-500'

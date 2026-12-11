@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { useFormContext } from 'react-hook-form';
+import { useFormState } from 'react-hook-form';
 
 import { cn } from '../../utils';
 
@@ -16,9 +16,10 @@ export const FormRootError = React.forwardRef<
 	HTMLParagraphElement,
 	React.HTMLAttributes<HTMLParagraphElement>
 >(({ className, children, ...props }, ref) => {
-	const { formState } = useFormContext();
-	const message = formState.errors.root?.message;
-	const body = message ? String(message) : children;
+	const { errors } = useFormState();
+	const rootMessage =
+		typeof errors.root?.message === 'string' ? errors.root.message.trim() : '';
+	const body = rootMessage || children;
 
 	if (!body) {
 		return null;

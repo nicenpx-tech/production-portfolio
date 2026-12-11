@@ -132,11 +132,19 @@ interface FormControlProps {
 export const FormControl = ({ children }: FormControlProps) => {
 	const { error, formItemId, formDescriptionId, formMessageId } = useFormField();
 
+	const existingDescribedBy = children.props['aria-describedby'];
+	const describedByTokens = [
+		...(typeof existingDescribedBy === 'string'
+			? existingDescribedBy.trim().split(/\s+/)
+			: []),
+		formDescriptionId,
+		...(error ? [formMessageId] : []),
+	].filter(Boolean);
+	const ariaDescribedBy = Array.from(new Set(describedByTokens)).join(' ');
+
 	return React.cloneElement(children, {
 		id: formItemId,
-		'aria-describedby': error
-			? `${formDescriptionId} ${formMessageId}`
-			: formDescriptionId,
+		'aria-describedby': ariaDescribedBy,
 		'aria-invalid': !!error,
 	});
 };
@@ -171,7 +179,9 @@ export const FormMessage = React.forwardRef<
 	React.HTMLAttributes<HTMLParagraphElement>
 >(({ className, children, ...props }, ref) => {
 	const { error, formMessageId } = useFormField();
-	const body = error ? String(error?.message ?? '') : children;
+	const errorMessage =
+		typeof error?.message === 'string' ? error.message.trim() : '';
+	const body = errorMessage || children;
 
 	if (!body) {
 		return null;

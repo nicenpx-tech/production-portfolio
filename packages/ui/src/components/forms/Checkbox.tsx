@@ -36,7 +36,7 @@ export const Checkbox = React.forwardRef<HTMLInputElement, CheckboxProps>(
 					className={cn(
 						'absolute inset-0 rounded-sm border border-gray-300 bg-white transition-colors',
 						'peer-checked:border-indigo-600 peer-checked:bg-indigo-600',
-						'peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-indigo-500 peer-focus-visible:ring-offset-2',
+						'peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-indigo-500 peer-focus-visible:ring-offset-2 dark:peer-focus-visible:ring-offset-gray-900',
 						'peer-disabled:cursor-not-allowed peer-disabled:opacity-50',
 						'peer-aria-invalid:border-red-500',
 						'dark:border-gray-700 dark:bg-gray-900 dark:peer-checked:border-indigo-500 dark:peer-checked:bg-indigo-500'
