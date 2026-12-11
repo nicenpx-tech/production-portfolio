@@ -17,8 +17,9 @@ export default defineConfig({
     server: {
       deps: {
         // Keep a single React instance: RHF must go through vite's deduped
-        // resolver instead of Node's externalized loading.
-        inline: [/react-hook-form/],
+        // resolver instead of Node's externalized loading. Inline Zod so
+        // named `z` imports resolve consistently across Node and Bun runtimes.
+        inline: [/react-hook-form/, /zod/],
       },
     },
   },
