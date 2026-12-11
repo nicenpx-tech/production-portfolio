@@ -18,7 +18,7 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
 				<select
 					ref={ref}
 					className={cn(
-						'flex h-10 w-full appearance-none rounded-md border border-gray-300 bg-white px-3 pr-9 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-red-500 aria-invalid:ring-red-500 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100',
+						'flex h-10 w-full appearance-none rounded-md border border-gray-300 bg-white px-3 pr-9 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900 disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-red-500 aria-invalid:ring-red-500 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100',
 						className
 					)}
 					{...props}
