@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { TextField, type TextFieldProps } from './TextField';
-import { Eye, EyeOff } from 'lucide-react';
+import { Eye, EyeOff } from '@repo/icons';
 import { useState } from 'react';
 
 export interface PasswordFieldProps extends Omit<TextFieldProps, 'type' | 'rightIcon' | 'onRightIconClick'> {
